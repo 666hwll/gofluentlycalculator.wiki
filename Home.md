@@ -1,6 +1,7 @@
 # Welcome to the gofluentlycalculator wiki!
 
 More pages will be added soon, this is just the framework!
+
 **Although this tool is called 'gofluentlycalculator'; 'gocalc' will be used to short things down.** 
  
 
@@ -16,13 +17,13 @@ gocalc --o Operator --f firstNumber --s secondNumber
 eg.: gocalc --o x --f -1507 --s 75757
 
 ## Funktions:
-1. + = Addition
+1. "+" = Addition
 
-2. - = Subtraction
+2. "-" = Subtraction
 
 3. x = Multi.
 
-4. * = Multi.
+4. "*" = Multi.
 
 5. / = Division
 
