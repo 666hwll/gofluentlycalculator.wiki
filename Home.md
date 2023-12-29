@@ -16,7 +16,7 @@ eg.: -1507 x 75757
 gocalc --o Operator --f firstNumber --s secondNumber
 eg.: gocalc --o x --f -1507 --s 75757
 
-## Funktions:
+## Funktionen:
 1. "+" = Addition
 
 2. "-" = Subtraction
