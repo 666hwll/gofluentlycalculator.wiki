@@ -41,9 +41,9 @@ eg.: gocalc --o x --f -1507 --s 75757
 
 12. % = pourcentage d'un nombre donne´; eg.: 25 % 80 = 20
 
-13. ! = facility; le deuxieme nombre se mulitplie avec lui; aka 5 ! 2 = 240 et 5 ! 0 pour exemple
+13. ! = facility; le deuxieme nombre se mulitplie avec lui; aka 5 ! 2 = 240 et 5 ! 0 par exemple
  
-14. round = '0 round 3' arrondit le dernier re´sultat avec une pre´cision de 3 pour exemple; tous autre premiere nombre va arrondir 
+14. round = '0 round 3' arrondit le dernier re´sultat avec une pre´cision de 3 par exemple; tous autre premiere nombre va arrondir 
 
 15. help = indiquer `a l'utilisateur le format de sortie
 
